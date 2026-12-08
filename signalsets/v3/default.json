@@ -50,7 +50,7 @@
   ]},
 { "hdr": "621", "rax": "6A1", "fcm1": true, "dbg": true, "cmd": {"22": "200A"}, "freq": 5,
   "signals": [
-    {"id": "BT50_ATF_T_1", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature 1"}
+    {"id": "BT50_ATF_T_1", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature 1", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "621", "rax": "6A1", "fcm1": true, "dbg": true, "cmd": {"22": "2014"}, "freq": 0.25,
   "signals": [
@@ -70,7 +70,7 @@
   ]},
 { "hdr": "621", "rax": "6A1", "fcm1": true, "dbg": true, "cmd": {"22": "2022"}, "freq": 5,
   "signals": [
-    {"id": "BT50_ATF_T_2", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature 2"}
+    {"id": "BT50_ATF_T_2", "path": "Transmission", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature 2", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "621", "rax": "6A1", "fcm1": true, "dbg": true, "cmd": {"22": "203A"}, "freq": 0.25,
   "signals": [
