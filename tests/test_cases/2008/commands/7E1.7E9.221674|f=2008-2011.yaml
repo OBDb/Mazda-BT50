@@ -1,0 +1,9 @@
+# Synthetic decoder examples for Mazda-BT50.
+command_id: 7E1.7E9.221674|f=2008-2011
+test_cases:
+- expected_values:
+    BT50_ATF_GAUGE: 72
+  response: '7E9056216740510'
+- expected_values:
+    BT50_ATF_GAUGE: 32
+  response: '7E90562167402D0'
