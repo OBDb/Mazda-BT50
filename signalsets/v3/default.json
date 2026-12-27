@@ -76,9 +76,9 @@
   "signals": [
     {"id": "BT50_TQ_CONV_SLIP", "path": "Transmission", "fmt": { "len": 16, "max": 32767, "min": -32768, "sign": true, "unit": "rpm" }, "name": "Torque converter slip"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "1674"}, "freq": 15, "filter": { "from": 2008, "to": 2011 },
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "1674"}, "freq": 5, "filter": { "to": 2011 },
   "signals": [
-    {"id": "BT50_ATF_GAUGE", "path": "Transmission", "fmt": { "len": 16, "max": 4533.0416666667, "min": -18, "mul": 5, "div": 72, "add": -18, "unit": "scalar" }, "name": "Transmission temperature, gauge reading"}
+    {"id": "BT50_ATF_T_7E1", "path": "Transmission", "fmt": { "len": 16, "max": 8191, "div": 8, "unit": "fahrenheit" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]}
 ]
 }
