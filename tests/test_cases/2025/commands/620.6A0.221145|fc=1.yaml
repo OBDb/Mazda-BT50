@@ -1,5 +1,14 @@
 command_id: 620.6A0.221145|fc=1
 test_cases:
 - expected_values:
+    BT50_CYL_2_FUEL: -0.28125
+  response: 6A0056211457FEE
+- expected_values:
+    BT50_CYL_2_FUEL: -0.26562
+  response: 6A0056211457FEF
+- expected_values:
     BT50_CYL_2_FUEL: -0.25
   response: 6A0056211457FF0
+- expected_values:
+    BT50_CYL_2_FUEL: -0.0625
+  response: 6A0056211457FFC

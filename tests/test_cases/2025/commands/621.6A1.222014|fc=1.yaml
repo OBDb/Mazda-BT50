@@ -1,5 +1,8 @@
 command_id: 621.6A1.222014|fc=1
 test_cases:
 - expected_values:
+    BT50_GEAR_RAT: 3.6076
+  response: 6A10462201474
+- expected_values:
     BT50_GEAR_RAT: 7.93
   response: 6A104622014FF

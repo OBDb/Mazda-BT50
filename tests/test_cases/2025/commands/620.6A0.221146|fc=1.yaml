@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     BT50_CYL_3_FUEL: 0.46875
   response: 6A005621146801E
+- expected_values:
+    BT50_CYL_3_FUEL: 0.5
+  response: 6A0056211468020
+- expected_values:
+    BT50_CYL_3_FUEL: 0.625
+  response: 6A0056211468028
