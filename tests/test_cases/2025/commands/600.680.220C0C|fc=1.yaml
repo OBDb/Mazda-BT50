@@ -1,0 +1,5 @@
+command_id: 600.680.220C0C|fc=1
+test_cases:
+- expected_values:
+    BT50_RR_WHL_SPD: 0
+  response: 68005620C0C0000

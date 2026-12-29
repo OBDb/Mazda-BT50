@@ -1,0 +1,5 @@
+command_id: 620.6A0.221144|fc=1
+test_cases:
+- expected_values:
+    BT50_CYL_1_FUEL: 0.42188
+  response: 6A005621144801B

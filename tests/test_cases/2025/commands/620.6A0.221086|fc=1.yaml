@@ -1,0 +1,5 @@
+command_id: 620.6A0.221086|fc=1
+test_cases:
+- expected_values:
+    BT50_BOOST_P: 88.59375
+  response: 6A0056210860B13

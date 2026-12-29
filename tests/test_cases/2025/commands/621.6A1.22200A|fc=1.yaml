@@ -1,0 +1,5 @@
+command_id: 621.6A1.22200A|fc=1
+test_cases:
+- expected_values:
+    BT50_ATF_T_1: 74
+  response: 6A10462200A72
