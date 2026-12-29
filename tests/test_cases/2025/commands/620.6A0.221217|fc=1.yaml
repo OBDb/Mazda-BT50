@@ -1,0 +1,5 @@
+command_id: 620.6A0.221217|fc=1
+test_cases:
+- expected_values:
+    BT50_TURBOCHARGER_OUTLET_T: 0
+  response: 6A0056212170028

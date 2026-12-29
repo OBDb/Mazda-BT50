@@ -1,0 +1,5 @@
+command_id: 620.6A0.221102|fc=1
+test_cases:
+- expected_values:
+    BT50_MAIN_FUEL_INJ_QTY: 3.34375
+  response: 6A00562110280D6

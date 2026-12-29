@@ -1,0 +1,5 @@
+command_id: 621.6A1.222018|fc=1
+test_cases:
+- expected_values:
+    BT50_ACT_ENG_TQ: 8
+  response: 6A10562201806B0

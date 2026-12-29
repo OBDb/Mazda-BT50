@@ -1,0 +1,5 @@
+command_id: 621.6A1.222017|fc=1
+test_cases:
+- expected_values:
+    BT50_CMD_GEAR: 251
+  response: 6A104622017FB

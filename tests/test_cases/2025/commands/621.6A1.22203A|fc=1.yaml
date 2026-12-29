@@ -1,0 +1,5 @@
+command_id: 621.6A1.22203A|fc=1
+test_cases:
+- expected_values:
+    BT50_TQ_CONV_SLIP: 8
+  response: 6A10562203A0008
