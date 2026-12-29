@@ -4,6 +4,21 @@ test_cases:
     BT50_ATF_T_1: 13
   response: 6A10462200A35
 - expected_values:
+    BT50_ATF_T_1: 14
+  response: 6A10462200A36
+- expected_values:
+    BT50_ATF_T_1: 15
+  response: 6A10462200A37
+- expected_values:
+    BT50_ATF_T_1: 17
+  response: 6A10462200A39
+- expected_values:
+    BT50_ATF_T_1: 19
+  response: 6A10462200A3B
+- expected_values:
+    BT50_ATF_T_1: 21
+  response: 6A10462200A3D
+- expected_values:
     BT50_ATF_T_1: 74
   response: 6A10462200A72
 - expected_values:
