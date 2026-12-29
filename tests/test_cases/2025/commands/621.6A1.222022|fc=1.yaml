@@ -1,5 +1,14 @@
 command_id: 621.6A1.222022|fc=1
 test_cases:
 - expected_values:
+    BT50_ATF_T_2: 18
+  response: 6A1046220223A
+- expected_values:
     BT50_ATF_T_2: 74
   response: 6A10462202272
+- expected_values:
+    BT50_ATF_T_2: 75
+  response: 6A10462202273
+- expected_values:
+    BT50_ATF_T_2: 76
+  response: 6A10462202274

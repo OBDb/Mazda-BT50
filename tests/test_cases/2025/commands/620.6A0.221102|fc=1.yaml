@@ -1,5 +1,14 @@
 command_id: 620.6A0.221102|fc=1
 test_cases:
 - expected_values:
+    BT50_MAIN_FUEL_INJ_QTY: 2.28125
+  response: 6A0056211028092
+- expected_values:
+    BT50_MAIN_FUEL_INJ_QTY: 2.5
+  response: 6A00562110280A0
+- expected_values:
     BT50_MAIN_FUEL_INJ_QTY: 3.34375
   response: 6A00562110280D6
+- expected_values:
+    BT50_MAIN_FUEL_INJ_QTY: 14.67188
+  response: 6A00562110283AB

@@ -1,5 +1,11 @@
 command_id: 620.6A0.221211|fc=1
 test_cases:
 - expected_values:
+    BT50_FUEL_T: 8
+  response: 6A00462121130
+- expected_values:
+    BT50_FUEL_T: 25
+  response: 6A00462121141
+- expected_values:
     BT50_FUEL_T: 26
   response: 6A00462121142

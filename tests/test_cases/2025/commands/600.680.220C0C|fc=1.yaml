@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     BT50_RR_WHL_SPD: 0
   response: 68005620C0C0000
+- expected_values:
+    BT50_RR_WHL_SPD: 6
+  response: 68005620C0C0686
